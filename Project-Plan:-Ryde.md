@@ -1,5 +1,3 @@
-### Project Plan: Ryde
-
 #### Project Summary and Timeline
 
 
