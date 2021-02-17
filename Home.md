@@ -1,11 +1,17 @@
 ### Project Plan: Ryde
 
-#### Project Summary
+#### Project Summary and Timeline
+
 
 #### Sketch
 
+
 #### Tools and Approaches
-Python, React.js, MongoDB, PyTest, Google Cloud.
+For our tech stack, we have chosen the following tools:
+* Frontend: JavaScript (React.js)
+* Backend: Python (Flask) and MongoDB
+* Hosting: Google Cloud
+* Unit and Software Testing: PyTest
 
 #### Feature Summaries
 
