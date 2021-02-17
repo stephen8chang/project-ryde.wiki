@@ -1,4 +1,4 @@
-### Welcome to the project-ryde wiki!
+### Project Plan: Ryde
 
 #### Project Summary
 
