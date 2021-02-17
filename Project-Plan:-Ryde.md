@@ -1,4 +1,5 @@
-#### Project Summary and Timeline
+#### Project Summary
+Project Ryde is a HaaS that utilizes the concepts of Uber and Lyft, but is a luxury experience limited to automated and/or electric cars.
 
 
 #### Sketch
