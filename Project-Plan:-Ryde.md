@@ -6,6 +6,7 @@ The project will use datasets from Kaggle.
 #### Sketch
 
 
+
 #### Tools and Approaches
 For our tech stack, we have chosen the following tools:
 * Frontend: JavaScript (React.js)
