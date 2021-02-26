@@ -5,7 +5,7 @@ The project will use datasets from Kaggle.
 
 #### Sketch
 
-
+[[https://github.com/stephen8chang/project-ryde/blob/main/image.jpg]]
 
 #### Tools and Approaches
 For our tech stack, we have chosen the following tools:
