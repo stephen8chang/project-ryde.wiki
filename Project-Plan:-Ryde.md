@@ -1,5 +1,5 @@
 #### Project Summary
-Project Ryde is a HaaS that services datasets in a manner similar to Amazon AWS. This project is currently headed by Stephen Chang, Norman Wang, Harish Rajanala, Dhiraj Manukonda, and Yash Dhaduti.
+Project Ryde is a HaaS that services datasets to users in a manner similar to Amazon AWS. This project is currently headed by Stephen Chang, Norman Wang, Harish Rajanala, Dhiraj Manukonda, and Yash Dhaduti.
 
 The project will use datasets from Kaggle. 
 
